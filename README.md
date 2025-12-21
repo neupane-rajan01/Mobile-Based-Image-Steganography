@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Image Steganography Mobile App
 
 A mobile-based image steganography application that allows users to hide and reveal secret messages in images using AES encryption and DES decryption algorithms.
@@ -205,3 +206,6 @@ For support and questions, please open an issue in the GitHub repository.
 
 **Note**: This application is for educational and legitimate use only. Always ensure you have permission to encrypt/decrypt images and respect privacy laws and regulations.
 
+=======
+# Mobile-Based-Image-Steganography
+>>>>>>> 2ff433759fa7a738fb5cc492332a4a6c0a34a819
